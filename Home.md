@@ -17,6 +17,6 @@
 
 - Som ScrumMaster vill jag snabbt kunna se hur vi ligger till så att jag kan se om jag behöver stötta någon lite extra. -- 9
 
-- Som utvecklare vill jag ha ett backend för att kunna registrera och administrera olika användare -- 
+- Som utvecklare vill jag ha ett backend för att kunna registrera och administrera olika användare -- 15
 
-- Som användare vill jag kunna söka efter information så att det blir enkelt att hitta
+- Som användare vill jag kunna söka efter information så att det blir enkelt att hitta -- 3
