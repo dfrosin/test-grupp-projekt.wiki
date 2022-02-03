@@ -5,7 +5,7 @@
 
 - Som användare vill jag kunna uppskatta tid för varje sprint-task så att vi enkelt kan kalkylera den totala tiden för ett projekt. --- 7
 
-- Som användare vill jag kunna jobba tillsammans med andra och se deras ändringar i realtid allt eftersom dem uppdateras
+- Som användare vill jag kunna jobba tillsammans med andra och se deras ändringar i realtid allt eftersom dem uppdateras -- 17
 
 - Som användare vill jag ha en "dashboard" med mina tasks så att kan planera min arbetsvecka/ arbetsdag.
 
