@@ -9,3 +9,13 @@
 - Som användare vill jag ha en "dashboard" med mina tasks så att kan planera min arbetsvecka/ arbetsdag.
 
 - Som användare vill jag kunna se en aktivitets-logg där man ser vem som loggat något och datum, tid
+
+- Som användare vill jag logga in så att mina uppgifter och profil sparas
+
+- Som användare vill jag kunna se hur långt tid det är kvar till deadline så att jag kan planera min tid
+
+- Som användare vill jag kunna se vem som äger vilken sprint så att vi kan samarbeta mer effektivt
+
+- Som ScrumMaster vill jag snabbt kunna se hur vi ligger till så att jag kan se om jag behöver stötta någon lite extra.
+
+- Som utvecklare vill jag ha ett backend för att kunna registrera och administrera olika användare
