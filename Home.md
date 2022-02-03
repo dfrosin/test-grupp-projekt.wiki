@@ -11,7 +11,7 @@
 
 - Som användare vill jag kunna se en aktivitets-logg där man ser vem som loggat något och datum, tid -- 8
 
-- Som användare vill jag logga in så att mina uppgifter och profil sparas
+- Som användare vill jag logga in så att mina uppgifter och profil sparas -- 16
 
 - Som användare vill jag kunna se hur långt tid det är kvar till deadline så att jag kan planera min tid
 
