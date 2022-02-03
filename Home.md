@@ -7,3 +7,5 @@
 - Som användare vill jag kunna jobba tillsammans med andra och se deras ändringar i realtid allt eftersom dem uppdateras
 
 - Som användare vill jag ha en "dashboard" med mina tasks så att kan planera min arbetsvecka/ arbetsdag.
+
+- Som användare vill jag kunna se en aktivitets-logg där man ser vem som loggat något och datum, tid
