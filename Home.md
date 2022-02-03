@@ -1,7 +1,7 @@
 # Project Backlog
 
-## 9
-- Som användare vill jag lägga till "task" och få möjlighet till att flagga dem i olika status (påbörjad, klar, vill ha hjälp) så att jag enkelt kan få en översikt
+
+- Som användare vill jag lägga till "task" och få möjlighet till att flagga dem i olika status (påbörjad, klar, vill ha hjälp) så att jag enkelt kan få en översikt --- 9
 
 - Som användare vill jag kunna uppskatta tid för varje sprint-task så att vi enkelt kan kalkylera den totala tiden för ett projekt.
 
