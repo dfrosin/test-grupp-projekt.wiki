@@ -9,7 +9,7 @@
 
 - Som användare vill jag ha en "dashboard" med mina tasks så att kan planera min arbetsvecka/ arbetsdag. -- 8
 
-- Som användare vill jag kunna se en aktivitets-logg där man ser vem som loggat något och datum, tid
+- Som användare vill jag kunna se en aktivitets-logg där man ser vem som loggat något och datum, tid -- 8
 
 - Som användare vill jag logga in så att mina uppgifter och profil sparas
 
