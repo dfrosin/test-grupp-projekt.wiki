@@ -2,7 +2,7 @@
 
 ## Sprint 1
 
-1.  Som användare vill jag lägga till "task" och få möjlighet till att flagga dem i olika status (påbörjad, klar, vill ha hjälp) så att jag enkelt kan få en översikt --- 9
+1. Som användare vill jag lägga till "task" och få möjlighet till att flagga dem i olika status (påbörjad, klar, vill ha hjälp) så att jag enkelt kan få en översikt --- 9
 5. Som användare vill jag kunna se en aktivitets-logg där man ser vem som loggat något och datum, tid -- 8
 6. Som användare vill jag logga in så att mina uppgifter och profil sparas -- 16
 9. Som utvecklare vill jag ha ett backend för att kunna registrera och administrera olika användare -- 15
