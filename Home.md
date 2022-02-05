@@ -13,6 +13,8 @@
 
 5. Som användare vill jag kunna se en aktivitets-logg där man ser vem som loggat något och datum, tid -- 8
 
+## Sprint 2
+
 6. Som användare vill jag logga in så att mina uppgifter och profil sparas -- 16
 
 7. Som användare vill jag kunna se vem som äger vilken sprint så att vi kan samarbeta mer effektivt -- 7
