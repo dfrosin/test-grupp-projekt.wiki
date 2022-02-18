@@ -16,4 +16,7 @@
 ###### 11. Som en användare vill jag kunna få en överblick över hur många tasks jag/gruppen har klarat av och har kvar genom grafiska tabeller -- 5
 ###### 8. Som en användare vill jag kunna lägga till tasks efter att sprinten är påbörjad -- 3 
 ###### 2. Som en användare vill jag kunna ta bort/uppdatera en task.
-###### 12. Som en användare vill jag kunna filtrera ut tasks.
+###### 12. Som en användare vill jag kunna filtrera ut tasks efter username,color,time?
+###### 13. Som en användare vill jag kunna ha flera aktiva användare på samma task för att kunna parprogrammera
+
+###### 14. Som en developer vill jag att teamet använder sig mer av kanbanboardet i github så vi ser hur projektet fortlöper.
