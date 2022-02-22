@@ -4,5 +4,5 @@
 3. Eslint/prettier ska ej ge fel vid push
 4. Alla komponenter stylas via sass och följer stilmallen 
 5. Inga stavfel, all text måste korrekturläsas av annan dev
-6. Alla komponenter följer följande struktur---> <script> <template> <style>
+6. Alla komponenter följer följande struktur---> <script>, <template>, <style>
 7. to be continued...
